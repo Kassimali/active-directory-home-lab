@@ -62,7 +62,7 @@ Active Directory OUs: Created IT and HR Organizational Units.
 
 Domain Verification: Verified the mydfir.local domain.
 
-![Domain Verification](./screenshots/active-directory-organizational-units.png)
+![Domain Verification](./screenshots/domain-verification.png)
 
 Domain Joining: Successfully joined the Windows 10 workstation to the domain.
 
